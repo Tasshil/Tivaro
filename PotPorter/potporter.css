@@ -388,6 +388,11 @@ header.scrolled {
   gap: 24px;
 }
 
+.showcase-grid.single-card {
+  grid-template-columns: 1fr;
+  max-width: 560px;
+}
+
 .showcase-card {
   background: var(--bg-warm-subtle);
   border-radius: var(--radius-lg);
@@ -1251,10 +1256,10 @@ footer {
     font-size: 0.88rem;
   }
 
-  /* قسم الألوان - ترتيب أفقي للألوان الأربعة */
+  /* قسم الألوان - ترتيب أفقي للألوان الثلاثة */
   .colors-unified-card {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 8px;
     padding: 14px 10px;
   }
@@ -1516,7 +1521,7 @@ footer {
   }
 
   .colors-unified-card {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 4px;
     padding: 10px 4px;
   }

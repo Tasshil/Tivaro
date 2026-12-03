@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  const availableColors = ['أحمر', 'برتقالي', 'أسود', 'أزرق'];
+  const availableColors = ['أحمر', 'برتقالي', 'أسود'];
 
   let selectedPackageId = 2; // Default to 2 pieces
   let deliveryType = 'home'; // 'home' or 'office'
